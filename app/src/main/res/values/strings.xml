@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Enigmawelt</string>
+    <string name="loading">Loading videos …</string>
+    <string name="error_loading">Videos could not be loaded.</string>
+    <string name="retry">Try again</string>
+    <string name="row_new">New episodes</string>
+    <string name="row_continue">Continue watching</string>
+    <string name="play">Play</string>
+    <string name="resume_at">Resume at %1$s</string>
+    <string name="from_start">From the beginning</string>
+    <string name="minutes">%1$d min</string>
+    <string name="playback_error">Playback failed.</string>
+    <string name="error_offline">No internet connection.</string>
+    <string name="offline_notice">Offline – showing the saved list</string>
+    <string name="row_all">All episodes</string>
+    <string name="search">Search</string>
+    <string name="search_hint">Search title, topic or tag …</string>
+    <string name="search_results">%1$d results</string>
+    <string name="search_none">Nothing found.</string>
+    <string name="watched">Watched</string>
+    <string name="mark_watched">Mark as watched</string>
+    <string name="mark_unwatched">Mark as unwatched</string>
+    <string name="chapters">Chapters</string>
+    <string name="chapter_label">Chapter %1$d/%2$d: %3$s</string>
+    <string name="update_available">Update %1$s</string>
+    <string name="update_title">Version %1$s available</string>
+    <string name="update_installed">Installed: %1$s</string>
+    <string name="update_now">Update now</string>
+    <string name="update_open_settings">Open settings</string>
+    <string name="update_permission">Android needs your permission once: in the list \u201cInstall unknown apps\u201d switch on \u201cEnigmawelt\u201d, then press Back.</string>
+    <string name="update_downloading">Downloading … %1$d %%</string>
+    <string name="update_downloading_unknown">Downloading …</string>
+    <string name="update_installing">Installer opened – please confirm the installation.</string>
+    <string name="update_failed">Update failed: %1$s</string>
+    <string name="update_back_hint">Back = later</string>
+</resources>

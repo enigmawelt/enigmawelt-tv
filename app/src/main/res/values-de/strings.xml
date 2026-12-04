@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="loading">Videos werden geladen …</string>
+    <string name="error_loading">Die Videos konnten nicht geladen werden.</string>
+    <string name="retry">Erneut versuchen</string>
+    <string name="row_new">Neue Folgen</string>
+    <string name="row_continue">Weiterschauen</string>
+    <string name="play">Abspielen</string>
+    <string name="resume_at">Weiter ab %1$s</string>
+    <string name="from_start">Von vorn</string>
+    <string name="minutes">%1$d Min.</string>
+    <string name="playback_error">Wiedergabe fehlgeschlagen.</string>
+    <string name="error_offline">Keine Verbindung zum Internet.</string>
+    <string name="offline_notice">Offline – gespeicherte Liste</string>
+    <string name="row_all">Alle Folgen</string>
+    <string name="search">Suchen</string>
+    <string name="search_hint">Titel, Thema oder Stichwort suchen …</string>
+    <string name="search_results">%1$d Treffer</string>
+    <string name="search_none">Nichts gefunden.</string>
+    <string name="watched">Gesehen</string>
+    <string name="mark_watched">Als gesehen markieren</string>
+    <string name="mark_unwatched">Als ungesehen markieren</string>
+    <string name="chapters">Kapitel</string>
+    <string name="chapter_label">Kapitel %1$d/%2$d: %3$s</string>
+    <string name="update_available">Update %1$s</string>
+    <string name="update_title">Version %1$s ist da</string>
+    <string name="update_installed">Installiert: %1$s</string>
+    <string name="update_now">Jetzt aktualisieren</string>
+    <string name="update_open_settings">Einstellung öffnen</string>
+    <string name="update_permission">Android braucht einmal deine Erlaubnis: In der Liste „Installieren unbekannter Apps“ den Schalter bei „Enigmawelt“ einschalten, dann Zurück drücken.</string>
+    <string name="update_downloading">Wird geladen … %1$d %%</string>
+    <string name="update_downloading_unknown">Wird geladen …</string>
+    <string name="update_installing">Installation geöffnet – bitte dort bestätigen.</string>
+    <string name="update_failed">Update fehlgeschlagen: %1$s</string>
+    <string name="update_back_hint">Zurück = später</string>
+</resources>
